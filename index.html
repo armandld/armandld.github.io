@@ -10,6 +10,10 @@
 <meta property="og:title" content="Armand Le Douarec | Personal">
 <meta property="og:description" content="About Armand Le Douarec, his hobbies and the questions he keeps coming back to.">
 <meta property="og:url" content="https://armandld.github.io/">
+<meta property="og:image" content="https://armandld.github.io/og-personal.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Armand Le Douarec, personal site">
 <link rel="canonical" href="https://armandld.github.io/">
 <style>
 :root{
@@ -29,15 +33,15 @@ a:hover{text-decoration-thickness:2px}
 .skip{position:absolute;left:1rem;top:-6rem;background:var(--paper);padding:.5rem}.skip:focus{top:0;z-index:4}
 header,footer,.links,nav,.meta{font-family:var(--sans);font-size:.82rem}
 header{position:sticky;top:0;z-index:2;background:var(--ink);color:white;padding:.7rem 0}
-.bar{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;align-items:baseline;gap:.35rem 1.2rem}
+.bar{display:flex;align-items:center;gap:.5rem 1.2rem;flex-wrap:wrap}
 .site-name{font-size:1.2rem;font-weight:600;letter-spacing:-.01em}
 nav,.links{display:flex;gap:.45rem 1.35rem;flex-wrap:wrap}
 header a{color:inherit;text-decoration:none}
 header a:hover{text-decoration:underline}
-header nav{font-size:.95rem;align-items:baseline;gap:.3rem .6rem}
+header nav{font-size:.95rem;align-items:center;gap:.3rem .6rem}
 header nav a{padding:.3rem 0}
 .sep{opacity:.5;user-select:none}
-.page-switch{display:inline-flex;align-items:center;gap:.45rem;min-height:36px;padding:.3rem .85rem;background:white;color:var(--ink);border:1px solid white;border-radius:4px;font-weight:650;white-space:nowrap}
+.page-switch{display:inline-flex;align-items:center;gap:.45rem;min-height:36px;margin-inline-start:auto;padding:.3rem .85rem;background:white;color:var(--ink);border:1px solid white;border-radius:4px;font-weight:650;white-space:nowrap}
 .page-switch:hover{background:#e8edf3;color:var(--ink);text-decoration:none}
 .page > .section:first-child{border-top:0}
 header :focus-visible{outline-color:white}
@@ -49,11 +53,6 @@ h3{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.18;letter-spacing:-.035em}
 .intro + .intro{margin-top:.7rem}
 .attention-note{font-size:.68rem}
 .section{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(10rem,1fr) minmax(0,2.8fr);gap:2rem;padding:2.4rem 0;scroll-margin-top:1rem}
-.section-me{
-  grid-template-columns:minmax(10rem,1fr) minmax(0,1.7fr) minmax(0,1.1fr);
-  align-items:start;
-}
-.me-photo{display:block;width:100%;height:auto;border-radius:4px}
 .content{max-width:43rem}
 article+article{border-top:1px solid var(--line);margin-top:1.55rem;padding-top:1.55rem}
 .meta{color:var(--muted);margin:.45rem 0 .85rem}
@@ -69,20 +68,8 @@ footer svg{width:1rem;height:1rem;flex:none}
 footer :focus-visible{outline:2px solid white;outline-offset:-2px}
 .questions{list-style:none;padding:0;margin-top:1rem;font-size:.85rem;color:var(--muted)}
 .questions li+li{margin-top:.6rem}
-@media(max-width:52rem){
-  .section-me{grid-template-columns:minmax(10rem,1fr) minmax(0,2.8fr)}
-  .me-photo{grid-column:2;max-width:23rem}
-}
-@media(max-width:45rem){
-  .section{grid-template-columns:1fr;gap:.85rem;padding:1.75rem 0}
-  .me-photo{grid-column:1;margin-top:.4rem}
-}
-@media(max-width:32rem){
-  .bar{width:calc(100% - 1.25rem);grid-template-columns:minmax(0,1fr) max-content}
-  .site-name{font-size:1.05rem}
-  header nav{grid-column:1 / -1;grid-row:2;gap:.25rem .45rem;font-size:.82rem}
-  .page-switch{grid-column:2;grid-row:1;padding-inline:.6rem}
-}
+@media(max-width:45rem){.section{grid-template-columns:1fr;gap:.85rem;padding:1.75rem 0}}
+@media(max-width:32rem){.bar{width:calc(100% - 1.25rem)}.site-name{font-size:1.05rem}header nav{gap:.25rem .45rem;font-size:.82rem}.page-switch{padding-inline:.6rem}}
 @media(max-width:24rem){footer a{font-size:.8rem;gap:.3rem}}
 </style>
 </head>
@@ -90,25 +77,19 @@ footer :focus-visible{outline:2px solid white;outline-offset:-2px}
 <header>
   <div class="bar">
     <h1 class="site-name"><a href="#main">Armand Le Douarec</a></h1>
-    <nav aria-label="Page sections">
-      <a href="#me">About me</a><span class="sep" aria-hidden="true">·</span>
-      <a href="#outside">Hobbies</a><span class="sep" aria-hidden="true">·</span>
-      <a href="#interests">Interesting stuff</a>
-    </nav>
+    <nav aria-label="Page sections"><a href="#me">Me</a><span class="sep" aria-hidden="true">·</span><a href="#outside">Hobbies</a><span class="sep" aria-hidden="true">·</span><a href="#interests">Interesting stuff</a></nav>
     <a class="page-switch" href="research/index.html">Research</a>
   </div>
 </header>
 <main id="main" class="page">
 
-<section class="section section-me" id="me"><h2>About me</h2><div class="content">
+<section class="section" id="me"><h2>Me</h2><div class="content">
 <p class="intro">I'm currently at wizard school (a.k.a. Oxford).</p>
-<p class="intro">I'm an ordinary human. I love science enough to talk about it all the time and come up with the occasional ridiculous theory. I hope I'm not going to become a slave to AI (and I hope you don't either). <small class="attention-note">(If you’re still reading this, you’ve passed the attention test. Bonus points for the eyesight)</small></p>
+<p class="intro">I'm an ordinary human. I love science enough to talk about it all the time and come up with the occasional ridiculous theory. I hope I'm not going to become a slave to AI (and I hope you don't either). <small class="attention-note">(If you can read this, you definitely pass the attention and concentration test. You also have great eyesight)</small></p>
 <p class="intro">The LinkedIn version would say I'm "Interested in theoretical CS (AI &amp; quantum), meaningful collaborations, and building tech with real-world impact". In other words, I'd like to leave my mark on Earth, I'm very social, and I'm genuinely curious about today's hot topics, like AI and quantum computing.</p>
 <p class="intro">I'm currently learning A LOT about computation, especially with diagrams. I love going down little research rabbit holes when I come across a theoretical question in something I'm studying that feels philosophical or just really cool.</p>
 <p class="intro">My favourite moments are when something finally clicks: I suddenly understand something I've been wrestling with on a subject I care about. I also really enjoy eating. Sometimes I keep going even when my belly hurts.</p>
-</div>
-<img class="me-photo" src="IMG_6321.webp" width="2048" height="1536" alt="photo">
-</section>
+</div></section>
 
 <section class="section" id="outside"><h2>Hobbies</h2><div class="content personal">
 <p>I love video games (Call of Duty, Zelda, Outer Wilds) and do a bit of sport: basketball, tennis and skiing (when I can afford it...).</p>
@@ -117,7 +98,7 @@ footer :focus-visible{outline:2px solid white;outline-offset:-2px}
 
 <section class="section interests" id="interests"><h2>Interesting stuff</h2>
 <div class="content personal">
-<p>Here are a few questions I keep coming back to, from AI and cognitive science to neuroscience and quantum physics.</p>
+<p>The questions I keep coming back to, at varying depth, are in AI, neuroscience, cognitive science and quantum physics.</p>
 <ul class="questions">
 <li>Does intelligence stem from language? What would follow if it did?</li>
 <li>Is consciousness unique to human beings, or are we efficient machines that have deluded ourselves about the reason for our existence?</li>
