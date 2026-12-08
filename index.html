@@ -54,6 +54,15 @@ h3{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.18;letter-spacing:-.035em}
 .attention-note{font-size:.68rem}
 .section{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(10rem,1fr) minmax(0,2.8fr);gap:2rem;padding:2.4rem 0;scroll-margin-top:1rem}
 .content{max-width:43rem}
+.me-content{display:flow-root}
+.me-photo{
+  float:right;
+  display:block;
+  width:42%;
+  height:auto;
+  margin:0 0 .85rem 1.25rem;
+  border-radius:4px;
+}
 article+article{border-top:1px solid var(--line);margin-top:1.55rem;padding-top:1.55rem}
 .meta{color:var(--muted);margin:.45rem 0 .85rem}
 article .links{margin-top:.75rem}
@@ -68,7 +77,13 @@ footer svg{width:1rem;height:1rem;flex:none}
 footer :focus-visible{outline:2px solid white;outline-offset:-2px}
 .questions{list-style:none;padding:0;margin-top:1rem;font-size:.85rem;color:var(--muted)}
 .questions li+li{margin-top:.6rem}
-@media(max-width:45rem){.section{grid-template-columns:1fr;gap:.85rem;padding:1.75rem 0}}
+@media(max-width:45rem){
+  .section{grid-template-columns:1fr;gap:.85rem;padding:1.75rem 0}
+  #me{grid-template-columns:max-content minmax(0,1fr);align-items:center}
+  .me-content{display:contents}
+  .me-photo{float:none;width:5rem;margin:0}
+  .me-content .intro{grid-column:1 / -1;margin:0}
+}
 @media(max-width:32rem){.bar{width:calc(100% - 1.25rem)}.site-name{font-size:1.05rem}header nav{gap:.25rem .45rem;font-size:.82rem}.page-switch{padding-inline:.6rem}}
 @media(max-width:24rem){footer a{font-size:.8rem;gap:.3rem}}
 </style>
@@ -83,9 +98,12 @@ footer :focus-visible{outline:2px solid white;outline-offset:-2px}
 </header>
 <main id="main" class="page">
 
-<section class="section" id="me"><h2>Me</h2><div class="content">
+<section class="section" id="me">
+<h2>Me</h2>
+<div class="content me-content">
+<img class="me-photo" src="IMG_6321.webp" width="2048" height="1536" alt="Armand holding out his hand as a monkey touches it.">
 <p class="intro">I'm currently at wizard school (a.k.a. Oxford).</p>
-<p class="intro">I'm an ordinary human. I love science enough to talk about it all the time and come up with the occasional ridiculous theory. I hope I'm not going to become a slave to AI (and I hope you don't either). <small class="attention-note">(If you can read this, you definitely pass the attention and concentration test. You also have great eyesight)</small></p>
+<p class="intro">I'm an ordinary human. I love science enough to talk about it all the time and come up with the occasional ridiculous theory. I hope I'm not going to become a slave to AI (and I hope you don't either). <small class="attention-note">(If you’re still reading this, you’ve passed the attention test. Bonus points for the eyesight)</small></p>
 <p class="intro">The LinkedIn version would say I'm "Interested in theoretical CS (AI &amp; quantum), meaningful collaborations, and building tech with real-world impact". In other words, I'd like to leave my mark on Earth, I'm very social, and I'm genuinely curious about today's hot topics, like AI and quantum computing.</p>
 <p class="intro">I'm currently learning A LOT about computation, especially with diagrams. I love going down little research rabbit holes when I come across a theoretical question in something I'm studying that feels philosophical or just really cool.</p>
 <p class="intro">My favourite moments are when something finally clicks: I suddenly understand something I've been wrestling with on a subject I care about. I also really enjoy eating. Sometimes I keep going even when my belly hurts.</p>
