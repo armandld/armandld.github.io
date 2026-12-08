@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armand Le Douarec | Research</title>
+<meta name="description" content="Research by Armand Le Douarec, MSc student in Quantum Technologies at Oxford, on optical feedback, anyons and quantum computation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%231e2d40'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='20'%20fill='%23ffffff'%20text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Armand Le Douarec | Research">
+<meta property="og:description" content="Research by Armand Le Douarec, MSc student in Quantum Technologies at Oxford, on optical feedback, anyons and quantum computation.">
+<meta property="og:url" content="https://armandld.github.io/research/">
+<link rel="canonical" href="https://armandld.github.io/research/">
+<style>
+:root{
+  color-scheme:light;
+  --paper:#fff; --ink:#1e2d40; --muted:#54606b;
+  --line:#ded8cd; --accent:#214b38; --wine:#762c48;
+  --sans:system-ui,sans-serif; --serif:Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:6.5rem;scroll-padding-bottom:6rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--serif)}
+.page,.bar{width:min(59rem,calc(100% - 2.5rem));margin-inline:auto}
+.page{padding-bottom:calc(4.5rem + env(safe-area-inset-bottom))}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.24em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-6rem;background:var(--paper);padding:.5rem}.skip:focus{top:0;z-index:4}
+header,footer,.links,nav,.meta{font-family:var(--sans);font-size:.82rem}
+header{position:sticky;top:0;z-index:2;background:var(--ink);color:white;padding:.7rem 0}
+.bar{display:flex;align-items:center;gap:.5rem 1.2rem;flex-wrap:wrap}
+.site-name{font-size:1.2rem;font-weight:600;letter-spacing:-.01em}
+nav,.links{display:flex;gap:.45rem 1.35rem;flex-wrap:wrap}
+header a{color:inherit;text-decoration:none}
+header a:hover{text-decoration:underline}
+header nav{font-size:.95rem;align-items:center;gap:.3rem .6rem}
+header nav a{padding:.3rem 0}
+.sep{opacity:.5;user-select:none}
+.page-switch{display:inline-flex;align-items:center;gap:.45rem;min-height:36px;margin-inline-start:auto;padding:.3rem .85rem;background:white;color:var(--ink);border:1px solid white;border-radius:4px;font-weight:650;white-space:nowrap}
+.page-switch:hover{background:#e8edf3;color:var(--ink);text-decoration:none}
+.page > .section:first-child{border-top:0}
+header :focus-visible{outline-color:white}
+h1,h2,h3,p,figure,dl,dd,ul{margin:0}
+h1,h2,h3{font-weight:400;text-wrap:balance}
+h2{font-size:clamp(1.3rem,2.5vw,1.6rem);line-height:1.18;letter-spacing:-.045em}
+h3{font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.18;letter-spacing:-.035em}
+.intro{max-width:38rem;color:var(--muted)}
+.intro + .intro{margin-top:.7rem}
+.attention-note{font-size:.68rem}
+.section{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(10rem,1fr) minmax(0,2.8fr);gap:2rem;padding:2.4rem 0;scroll-margin-top:1rem}
+.content{max-width:43rem}
+article+article{border-top:1px solid var(--line);margin-top:1.55rem;padding-top:1.55rem}
+.meta{color:var(--muted);margin:.45rem 0 .85rem}
+article .links{margin-top:.75rem}
+article .links a{color:var(--wine)}
+.soon{color:var(--muted)}
+.personal p+p{margin-top:1rem}
+footer{position:fixed;inset:auto 0 0;background:var(--ink);z-index:2;padding-bottom:env(safe-area-inset-bottom)}
+footer nav{justify-content:center;gap:clamp(.15rem,2vw,2rem);padding:.15rem .4rem}
+footer a{display:inline-flex;align-items:center;gap:.45rem;min-height:30px;min-width:32px;justify-content:center;padding:.15rem .4rem;color:white;text-decoration:none}
+footer a:hover{background:#34475e;text-decoration:underline}
+footer svg{width:1rem;height:1rem;flex:none}
+footer :focus-visible{outline:2px solid white;outline-offset:-2px}
+.questions{list-style:none;padding:0;margin-top:1rem;font-size:.85rem;color:var(--muted)}
+.questions li+li{margin-top:.6rem}
+@media(max-width:45rem){.section{grid-template-columns:1fr;gap:.85rem;padding:1.75rem 0}}
+@media(max-width:32rem){.bar{width:calc(100% - 1.25rem)}.site-name{font-size:1.05rem}header nav{gap:.25rem .45rem;font-size:.82rem}.page-switch{padding-inline:.6rem}}
+@media(max-width:24rem){footer a{font-size:.8rem;gap:.3rem}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="bar">
+    <h1 class="site-name"><a href="#main">Armand Le Douarec</a></h1>
+    <a class="page-switch" href="../index.html">Personal</a>
+  </div>
+</header>
+<main id="main" class="page">
+
+<section class="section" id="research"><h2>Some research</h2><div class="content">
+
+<article><h3>Quantifying the power of feedback in photonic quantum computing</h3><p class="meta">2026 · With Giovanni de Felice · Relational Intelligence</p>
+<p>What happens when some of the light leaving an interferometer is sent back through it? We study how quickly the loop forgets its initial state and how the choice of feedback changes the computational power of the circuit.</p>
+<div class="links"><a href="https://armandld.github.io/PowerofStationaryBS.pdf" target="_blank" rel="noopener" aria-label="Read: Quantifying the power of feedback in photonic quantum computing">Read</a></div></article>
+
+<article><h3>What coherent light and photon counting reveal about a linear optical circuit with optical feedback</h3><p class="meta">2026</p>
+<p>Two optical circuits can look identical under one experiment and different under another. I study which features of a circuit with feedback can be recovered by changing the light we send in and the correlations we measure at the output.</p>
+<div class="links"><a href="https://armandld.github.io/ExpressivityofRecPhotonics.pdf" target="_blank" rel="noopener" aria-label="Read: What coherent light and photon counting reveal about a linear optical circuit with optical feedback">Read</a></div></article>
+
+<article><h3>What does an anyon remember?</h3><p class="meta">2026</p>
+<p>Which braid histories does a system of anyons actually keep? Reading the image of the braid group as a memory turns the Property F conjecture into a statement about the size of that memory: a theory forgets all but finitely many histories exactly when the square of its total quantum dimension is an integer. None of the mathematics is new, the note is an interpretation of it.</p>
+<div class="links"><a href="https://armandld.github.io/WhatDoesAnAnyonRemember.pdf" target="_blank" rel="noopener" aria-label="Read: What does an anyon remember?">Read</a></div></article>
+
+<article><h3>A debt equation for quantum interest</h3><p class="meta soon">2026</p>
+<!-- Add two or three sentences here, and a <div class="links"> with the link, once the PDF is online. --></article>
+
+<article><h3>Can quantum optimisation help choose where to refine a plasma simulation?</h3><p class="meta">2026 · Bachelor's project · Imperial College London</p>
+<p>I tested this across several magnetic instabilities. A rule based on the local physics transferred across scenarios, while adding the quantum circuit gave no consistent improvement.</p>
+<div class="links"><a href="https://armandld.github.io/qhas_report.pdf" target="_blank" rel="noopener" aria-label="Read: Can quantum optimisation help choose where to refine a plasma simulation?">Read</a><a href="https://github.com/armandld/BA_Proj" target="_blank" rel="noopener" aria-label="Code: Can quantum optimisation help choose where to refine a plasma simulation?">Code</a></div></article>
+
+<!-- Template for a new entry: copy the block below, keep it in the order you want it read.
+<article><h3>Title</h3><p class="meta">2026 · With … · Where</p>
+<p>Two or three sentences: the question, what you did, what came out.</p>
+<div class="links"><a href="…" target="_blank" rel="noopener" aria-label="Read: Title">Read</a><a href="…" target="_blank" rel="noopener" aria-label="Code: Title">Code</a></div></article>
+-->
+
+</div></section>
+
+</main>
+<footer><nav aria-label="Contact and profiles">
+<a href="https://github.com/armandld" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.23.41-2.81-.55-2.99-1.05-.1-.26-.53-1.05-.91-1.26-.31-.17-.75-.59-.01-.6.7-.01 1.2.64 1.37.91.8 1.35 2.08.97 2.59.74.08-.58.31-.97.56-1.19-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.6c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+<a href="mailto:armandledouarec@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+<a href="https://www.linkedin.com/in/armand-ld" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="3"/><path fill="var(--ink)" d="M5 10h3v9H5zm4.8 0h2.9v1.2c.6-.9 1.5-1.5 2.9-1.5 2.6 0 3.4 1.7 3.4 4.2V19h-3v-4.8c0-1.2-.2-2-1.5-2s-1.8.9-1.8 2V19H9.8z"/><circle fill="var(--ink)" cx="6.5" cy="6.6" r="1.65"/></svg></a>
+<a href="https://armandld.github.io/cv.pdf">CV</a>
+</nav></footer>
+</body></html>
